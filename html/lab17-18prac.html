@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <h1>Student Portal</h1>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#attendance">Attendance</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <section id="dashboard">
+        <h2>Welcome, Student</h2>
+        <p>Branch: CSE | Semester: 1 | Section: A</p>
+        <button>View Timetable</button>
+    </section>
+
+    <hr>
+
+    <section id="attendance">
+        <h2>Attendance</h2>
+
+        <table border="1" cellpadding="6">
+            <tr>
+                <th>Subject</th>
+                <th>Attended</th>
+                <th>Total</th>
+            </tr>
+            <tr>
+                <td>C Programming</td>
+                <td>28</td>
+                <td>32</td>
+            </tr>
+            <tr>
+                <td>IWT</td>
+                <td>25</td>
+                <td>30</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="notices">
+        <h2>Notices</h2>
+        <ul>
+            <li>Mid-semester exams start next month.</li>
+            <li>Submit practical files before the lab viva.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="feedback">
+        <h2>Send Feedback</h2>
+
+        <form>
+            <label for="fn">Your Name:</label>
+            <input type="text" id="fn" required>
+
+            <br><br>
+
+            <label for="msg">Message:</label>
+            <br>
+            <textarea id="msg" rows="4" cols="30" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Portal</p>
+    </footer>
+
+</body>
+</html>
