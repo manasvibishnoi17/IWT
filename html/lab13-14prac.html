@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+</head>
+<body>
+  <h2>Validated Registration Form</h2>
+  <form action="#" method="post">
+     <label for="name">Name (letters only):</label><br>
+    <input type="text" id="name" required minlength="3" maxlength="30"
+           pattern="[A-Za-z ]+" title="Use letters and spaces only"><br><br>
+
+  <label for="email">Email:</label><br>
+    <input type="email" id="email" required placeholder="you@example.com"><br><br>
+
+    <label for="phone">Mobile (10 digits):</label><br>
+    <input type="tel" id="phone" required pattern="[6-9][0-9]{9}"
+           title="Enter a 10 digit Indian mobile number"><br><br>
+
+    <label for="age">Age (17 to 25):</label><br>
+    <input type="number" id="age" required min="17" max="25"><br><br>
+
+    <label for="marks">12th Percentage (45 to 100):</label><br>
+    <input type="number" id="marks" required min="45" max="100" step="0.1"><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" required min="2000-01-01" max="2010-12-31"><br><br>
+
+    <label for="pw">Password (min 8 characters):</label><br>
+    <input type="password" id="pw" required minlength="8"
+           pattern="(?=.*[0-9])(?=.*[A-Z]).{8,}"
+           title="At least 8 characters with one capital letter and one digit"><br><br>
+
+    <label for="site">Portfolio URL (optional):</label><br>
+    <input type="url" id="site"><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
