@@ -1,0 +1,57 @@
+EXPERIMENT NO. 1
+
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+INTRODUCTION
+A client requests data or a service. A server receives the request, processes it and returns a response. This request–response exchange is the foundation of the World Wide Web and networked applications.
+
+CLIENT–SERVER ARCHITECTURE
+Client: A device or program (such as a browser or mobile app) that sends requests to a server and displays the result. It handles presentation but relies on the server for data or processing.
+
+Server: An always-on computer or program that listens for requests, processes them (for example, by running logic or querying a database), and returns an appropriate response.
+
+KEY TECHNOLOGIES
+HTTP/HTTPS: Protocols commonly used by browsers and web servers to communicate.
+DNS (Domain Name System): Translates human-readable domain names into server IP addresses.
+TCP/IP: Protocol suite that supports delivery of data between client and server.
+Ports: Endpoints on which servers listen for connections, such as port 80 for HTTP and port 443 for HTTPS.
+
+TYPES OF CLIENT–SERVER ARCHITECTURE
+1-Tier Architecture (Monolithic Model)
+The user interface, business logic and data storage reside in one layer, usually on the same machine or within one application. Examples include Microsoft Excel and local personal-finance tools. Advantages: simple to build and deploy, with no network overhead. Limitations: not scalable, no separation of concerns and unsuitable for multi-user environments. It is best for small standalone offline applications.
+
+2-Tier Architecture
+The client handles the presentation layer, while the server handles business logic and data storage. The client communicates directly with the server, which processes the request and interacts with the database. Example: a desktop application connected directly to a central database. Advantages: simple, fast for a small number of users and easy to implement. Limitations: limited scalability, possible server bottlenecks and difficult client-side updates.
+
+3-Tier Architecture
+A dedicated application layer is placed between the client and the data server. The client is the presentation layer; the application server processes requests and business rules; and the database server stores and retrieves data. Advantages: better scalability and maintainability, centralized logic, lightweight clients and improved security. Limitations: more complex and potentially higher latency if layers are not optimized. Common in web applications and SaaS products.
+
+N-Tier Architecture
+Extends the 3-tier model with specialized layers such as caching, load balancing, authentication, analytics or API gateways. Each layer focuses on a responsibility and communicates with adjacent layers, supporting modularity and scalability.
+
+HTTP REQUEST–RESPONSE CYCLE
+An HTTP request contains a method (such as GET or POST), URL, headers and optionally a body. The response contains a status code (such as 200 OK or 404 Not Found), headers and a response body. A typical page load involves resolving the domain with DNS, establishing a TCP/TLS connection, sending the HTTP request, server processing, receiving the HTTP response and rendering the page in the browser.
+
+PROCEDURE: OBSERVE HTTP TRAFFIC USING BROWSER DEVELOPER TOOLS
+1. Open the HTML file in a browser while connected to the internet.
+2. Press F12 or Ctrl + Shift + I to open Developer Tools.
+3. Select the Network tab and ensure recording is enabled.
+4. Click Send GET Request or Send POST Request on the webpage.
+5. Select the request row in the Network panel.
+6. Inspect Headers, Preview/Response and Timing.
+7. Note the Request URL, Request Method, Status Code, Request Headers, Response Headers and Response body.
+
+SAMPLE OBSERVATIONS
+GET request: method GET; expected successful response status 200 OK.
+POST request: method POST; sends a JSON request body; the demo service normally returns a created-resource response.
+The exact status, headers and timing depend on network conditions and the external demo service.
+
+RESULT
+Client–server architecture and the HTTP request–response cycle are explained. GET and POST requests can be observed in the browser Network panel.
+
+CONCLUSION
+Browser Developer Tools make it possible to inspect the messages exchanged between a client and a server, including request methods, status codes, headers and response data.
+
+NOTE
+The supplied practical file describes Experiment 1 as a theory and Developer Tools observation exercise and does not provide a program listing. The HTML file in this folder is an added demonstration page for generating observable GET and POST requests. It uses the public JSONPlaceholder test API and therefore requires an internet connection.

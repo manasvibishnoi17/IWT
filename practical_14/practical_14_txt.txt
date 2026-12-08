@@ -1,0 +1,24 @@
+EXPERIMENT NO. 14
+
+AIM
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+INTRODUCTION
+CSS Flexbox is a one-dimensional layout system used to arrange items in rows or columns. It provides alignment, spacing, wrapping and flexible sizing. This practical uses Flexbox to build a responsive food menu.
+
+CONCEPTS / FEATURES USED
+The menu uses display: flex, flex-direction, justify-content, align-items, flex-wrap, gap, flex sizing, card spacing and hover transitions to arrange food cards.
+
+PROCEDURE
+1. Create the HTML file using the supplied code.
+2. Save the file with the exact filename shown in this folder.
+3. For Experiment 11, keep practical_11_style.css in the same folder as the HTML file.
+4. Open the HTML file in a web browser.
+5. Resize the browser window where responsive behaviour is relevant.
+6. Inspect the page and verify the CSS features listed above.
+
+RESULT
+The webpage demonstrates the concepts and properties specified in the aim of this experiment.
+
+CONCLUSION
+The practical shows how CSS rules and layout properties can be used to style HTML content and organize a webpage.

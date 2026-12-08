@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Pulse &mdash; Responsive News Portal</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 16px; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #f8fafc; min-height: 100vh; width: 100%; display: flex; flex-direction: column; }
+    header { background: linear-gradient(90deg, #991b1b, #b91c1c); padding: 1.8vh 3vw; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; border-bottom: 0.2rem solid #f87171; }
+    .logo { font-size: clamp(1.35rem, 2.5vw, 2rem); font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+    nav { display: flex; gap: 0.6rem; font-size: 0.88rem; font-weight: 600; }
+    nav span { background: rgba(0, 0, 0, 0.28); padding: 0.35em 0.85em; border-radius: 0.3rem; cursor: pointer; transition: 0.2s; }
+    nav span:hover { background: #fff; color: #b91c1c; }
+    .ticker { background: #1e293b; padding: 0.55rem 3vw; font-size: 0.88rem; color: #fbbf24; border-bottom: 1px solid #334155; }
+    main { flex: 1; width: 100%; padding: 2vh 3vw; display: grid; grid-template-columns: 1fr; gap: 1.1rem; }
+    article { background: #1e293b; border: 1px solid #334155; border-radius: 0.6rem; padding: 1.2rem; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s; }
+    article:hover { transform: translateY(-0.2rem); border-color: #38bdf8; }
+    .lead { border-left: 0.3rem solid #ef4444; background: linear-gradient(145deg, #1e293b, #172554); }
+    .cat { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #38bdf8; font-weight: 700; margin-bottom: 0.4em; display: block; }
+    h2 { font-size: 1.15rem; line-height: 1.3; margin-bottom: 0.5em; color: #f1f5f9; }     .lead h2 { font-size: 1.45rem; }
+    p { font-size: 0.92rem; line-height: 1.5; color: #cbd5e1; margin-bottom: 0.75em; }
+    .meta { font-size: 0.8rem; color: #94a3b8; border-top: 1px solid #334155; padding-top: 
+0.5em; }
+    footer { background: #020617; text-align: center; padding: 1.4vh 3vw; font-size: 0.82rem; color: #94a3b8; }
+    @media (min-width: 600px) {
+      main { grid-template-columns: repeat(2, 1fr); }
+      .lead { grid-column: span 2; }
+    }
+    @media (min-width: 1024px) {
+      main { grid-template-columns: repeat(4, 1fr); }
+      .lead { grid-column: span 2; grid-row: span 2; }
+      .lead h2 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><div class="logo">The Daily Pulse</div><small style="font-size:0.82rem; color:#fecaca;">Global News &bull; Mobile, Tablet &amp; Desktop Responsive 
+Portal</small></div>
+    <nav><span>World</span><span>Tech</span><span>Science</span><span>Markets</span></nav>   </header>
+  <div class="ticker"><strong>BREAKING:</strong> Quantum photonic processors achieve room-temperature stability &bull; Global renewable grid capacity surpasses 45% milestone</div>
+  <main>
+    <article class="lead"><div><span class="cat">Lead Story &bull; Technology</span><h2>Next-Generation Photonic Chips Redefine Data Center Energy Efficiency</h2><p>Researchers have demonstrated an optical interconnect architecture capable of routing terabits of AI training data using light pulses rather than copper traces, cutting thermal dissipation by over 65% across hyperscale clusters.</p><p>Commercial fabrication partners confirm pilot wafer runs will enter cloud infrastructure testing early next year, promising faster inference speeds and smaller carbon footprints.</p></div><div class="meta">By Ananya Verma &bull; 14 mins ago &bull; 5 min read</div></article>     <article><div><span class="cat">Space &amp; Science</span><h2>Lunar South Pole Relay Satellites Enter Polar Orbit</h2><p>Three autonomous communication orbiters have successfully locked into lunar halo trajectories to provide continuous high-bandwidth telemetry for upcoming surface rovers.</p></div><div class="meta">By R. K. Nair &bull; 42 mins ago</div></article>
+    <article><div><span class="cat">Global Markets</span><h2>Clean Energy Bonds Surge as Grid Storage Costs Hit Record Low</h2><p>Utility-scale sodium-ion battery deployments have dropped 28% year-over-year, accelerating sovereign investment in cross-border green transmission corridors.</p></div><div class="meta">By Meera Krishnan &bull; 1 hour ago</div></article>
+    <article><div><span class="cat">Climate &amp; Policy</span><h2>Coastal Cities Adopt AI-Driven Flood Barrier Forecasting</h2><p>Real-time tidal sensors paired with predictive atmospheric modeling now give port authorities a 72-hour automated response window against extreme storm surges.</p></div><div class="meta">By Devansh Joshi &bull; 2 hours ago</div></article>
+    <article><div><span class="cat">Health &amp; Biotech</span><h2>CRISPR-Based Rapid Diagnostics Approved for Point-of-Care Clinics</h2><p>Portable paper-strip biosensors deliver high-accuracy pathogen screening within 15 minutes without requiring coldchain laboratory refrigeration.</p></div><div class="meta">By Dr. Priya Menon &bull; 3 hours ago</div></article>
+  </main>
+  <footer>Pure HTML5 &amp; CSS3 Responsive News Portal &bull; Viewport Units, Relative Units &amp; Media Queries &bull; 51 Lines Total</footer>
+</body>
+</html>

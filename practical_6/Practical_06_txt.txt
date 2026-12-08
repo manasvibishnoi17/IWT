@@ -1,0 +1,19 @@
+PRACTICAL NO. 6
+
+AIM
+Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+THEORY
+An HTML form collects information entered by a user. The form element groups controls and can submit their values. Input types such as text, email, and password accept different kinds of data. Radio buttons allow one choice from a group, checkboxes allow multiple selections, select creates a dropdown, and textarea accepts longer text. Labels identify form controls, while buttons submit or reset the form.
+
+PROCEDURE
+1. Save the file as registration.html and open it in a browser.
+2. Enter sample student details.
+3. Select a programme, gender option, and interests.
+4. Test the Submit and Reset buttons. The demonstration prevents actual data submission.
+
+LEARNING OUTCOME
+Create a student registration form containing the required HTML5 form controls.
+
+CONCLUSION
+A student registration form was designed with text, password, radio, checkbox, dropdown, textarea, and button controls.

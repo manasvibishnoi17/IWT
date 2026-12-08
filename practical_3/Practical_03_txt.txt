@@ -1,0 +1,19 @@
+PRACTICAL NO. 3
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+THEORY
+Semantic HTML elements describe the purpose of different parts of a webpage. The header introduces the page, nav contains navigation links, main holds the primary content, section groups related topics, article represents independent content, aside contains supporting information, and footer provides closing details. Semantic structure improves readability, accessibility, and search-engine understanding.
+
+PROCEDURE
+1. Save the file as department.html.
+2. Open it in a browser.
+3. Use the navigation links to jump to the About, Programmes, and Contact sections.
+4. Inspect the page structure using the Elements panel in Developer Tools.
+
+LEARNING OUTCOME
+Use semantic HTML5 elements to create a clearly organised department webpage.
+
+CONCLUSION
+A department webpage was developed with semantic sections and working in-page navigation.

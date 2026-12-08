@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complete CSS Fundamentals Guide</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="practical_11_style.css">
+  <!-- Internal CSS -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0f172a; /* Hex Color */
+      color: rgb(248, 250, 252); /* RGB Color */
+      min-height: 100vh; /* vh Unit eliminates bottom empty space */
+      display: flex;
+      flex-direction: column;
+    }
+    #top-banner { /* ID Selector */
+      background: linear-gradient(135deg, hsl(221, 83%, 42%), hsl(262, 83%, 45%)); /* HSL Colors */
+      padding: 1.8rem 4%; /* rem and % Units */
+      border-bottom: 3px solid #38bdf8;
+    }
+    .subhead { /* Class Selector */
+      font-size: 1.15rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.5px; color: #38bdf8; margin-bottom: 10px;
+    }
+    [data-highlight="true"] { color: gold; font-weight: bold; font-style: italic; } /* Attribute & Named Color */
+    footer { background: #020617; text-align: center; padding: 12px; font-size: 0.9rem; letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+  <header id="top-banner">
+    <h1 style="font-size: 2rem; letter-spacing: 2px; text-transform: uppercase;">Mastering 
+CSS Architecture &amp; Typography</h1>
+    <!-- Inline CSS -->
+    <p style="text-indent: 0; margin: 6px 0 0; color: #e0f2fe; font-style: italic;">A zero-gap editorial reference built with Pure HTML5 &amp; CSS3 in 50 lines.</p>
+  </header>
+  <section class="band" style="background-color: #0f172a;">
+    <h2 class="subhead">1. Cascade Origins &amp; Precision Selectors</h2>
+    <div class="cols">
+      <p>Cascading Style Sheets operate across three distinct priority tiers. <span datahighlight="true">External stylesheets</span> linked via the head govern global consistency across multi-page websites, minimizing code duplication and browser caching overhead.</p>
+      <p><span data-highlight="true">Internal style blocks</span> reside directly within the document head to control single-page structural rules, resets, and theme variables without requiring external network requests.</p>
+      <p><span data-highlight="true">Inline style attributes</span> attach directly to HTML elements, overriding external and internal declarations through maximum specificity for rapid, targeted visual adjustments.</p>
+      <p>Precision targeting relies on selectors: universal selectors reset browser defaults, type selectors style base tags, class selectors group reusable patterns, ID selectors target unique landmarks, and attribute selectors filter elements dynamically.</p>     </div>
+  </section>
+  <section class="band" style="background-color: hsl(222, 47%, 14%); border-top: 1px solid #334155;">
+    <h2 class="subhead" style="color: #a78bfa;">2. Color Spaces, Fluid Units &amp; 
+Editorial Typography</h2>
+    <div class="cols">
+      <p>Modern CSS supports multiple color models tailored to specific workflows. <span data-highlight="true">Hexadecimal codes</span> offer compact RGB representation, <span data-highlight="true">RGB/RGBA functions</span> control additive screen light and alpha opacity, <span data-highlight="true">HSL values</span> allow intuitive hue, saturation, and lightness tuning, while <span data-highlight="true">named keywords</span> provide instant readability.</p>
+      <p>Responsive scaling requires mixing absolute and relative units. Fixed pixels (<span data-highlight="true">px</span>) define crisp borders, root-relative <span datahighlight="true">rem</span> units maintain accessible typographic hierarchy, <span datahighlight="true">em</span> units scale proportionally with parent containers, and viewport units (<span data-highlight="true">vh/vw</span>) paired with percentages (<span data-highlight="true">%</span>) stretch layouts edge-to-edge.</p>
+      <p style="text-decoration: underline dotted #a78bfa;">Editorial readability depends on deliberate text styling: balanced line-height prevents vertical crowding, letter-spacing opens uppercase headings, text-indent marks paragraph openings, justified alignment creates clean column edges, and multi-column properties eliminate dead screen space.</p>     </div>
+  </section>
+  <footer>Pure HTML5 &amp; CSS3 &bull; Zero JavaScript &bull; Inline, Internal &amp; External CSS &bull; 50 Lines Total</footer>
+</body>
+</html>

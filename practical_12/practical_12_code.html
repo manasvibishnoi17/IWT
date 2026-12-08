@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> - Student Academic Profile</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    /* Inheritance: font-family, color, and line-height cascade down to all child elements */     body { font-family: 'Segoe UI', system-ui, sans-serif; color: #f8fafc; line-height: 1.5; background: #0f172a; min-height: 100vh; display: flex; flex-direction: column; }
+    /* Element Selectors (Specificity: 0,0,1) */
+    header { background: linear-gradient(90deg, #1d4ed8, #4f46e5); padding: 1.2rem 3%; border-bottom: 3px solid #38bdf8; }
+    p { font-size: 0.92rem; color: #cbd5e1; margin-bottom: 4px; }
+    footer { background: #020617; text-align: center; padding: 8px; font-size: 0.82rem; color: 
+#94a3b8; }
+    /* Class Selectors (Specificity: 0,1,0) */
+    .row { flex: 1; padding: 0.9rem 3%; border-bottom: 1px solid #334155; display: flex; flex-direction: column; justify-content: center; }
+    .badge { color: #38bdf8; font-weight: 700; }
+    .tag { background: #1e293b; border: 1px solid #475569; padding: 1px 7px; border-radius: 
+4px; font-size: 0.85rem; color: #e2e8f0; }
+    /* ID Selector (Specificity: 1,0,0) - Beats Class (.badge) & Element (p) */
+    #top-rank { color: #fbbf24; text-decoration: underline; }
+    /* Attribute Selectors (Specificity: 0,1,0) */
+    [data-status="active"] { background: #065f46; color: #a7f3d0; padding: 2px 8px; border-radius: 4px; font-weight: 700; font-size: 0.82rem; }     [data-tier="honors"] { border-left: 4px solid #38bdf8; }
+    /* Combined Selectors: Child (>), Descendant ( ), Adjacent Sibling (+), & Compound 
+(p.note) */
+    section > h2 { color: #38bdf8; font-size: 1rem; text-transform: uppercase; letter-spacing: 
+1.2px; margin-bottom: 4px; }
+    .row p { text-align: justify; }
+    h2 + p { color: #f1f5f9; font-weight: 500; }
+    p.note { color: #f472b6; font-style: italic; margin-bottom: 0; } /* (0,1,1) overrides p (0,0,1) */   </style>
+</head>
+<body>
+  <header>
+    <h1 style="font-size: 1.75rem; letter-spacing: 1px;"> &bull; B.Tech Computer Science 
+&amp; Engineering</h1>
+    <p style="margin: 4px 0 0; color: #e0f2fe;">Roll No: CSE2026-108 &bull; Semester V &bull; University Roll: 2401920100108 &bull; Status: <span data-status="active">ACTIVE 
+HONOR ROLL</span></p>
+  </header>
+  <section class="row" data-tier="honors" style="background: #0f172a;">
+    <h2>1. Academic Profile, Core Coursework &amp; CGPA Standing</h2>
+    <p>Pursuing undergraduate studies in Computer Science &amp; Engineering with a cumulative CGPA of <span id="top-rank" class="badge">9.68 / 10.0</span> (Department Rank 2).</p>
+    <p class="note">Core subjects mastered: <span class="tag">Computer Organization &amp; Architecture</span> <span class="tag">Relational DBMS</span> <span class="tag">Data Science &amp; ML</span> <span class="tag">Object-Oriented C++</span> <span class="tag">Operating Systems</span></p>
+  </section>
+  <section class="row" style="background: #162032;">
+    <h2>2. Technical Projects &amp; Systems Engineering Lab Work</h2>
+    <p>Designed a <span class="badge">Commercial Sales Transaction Engine</span> modeled with Level-0 Context Diagrams, Level-1 DFDs, and normalized 3NF relational schemas.</p>
+    <p class="note">Built <span class="badge">K-Means &amp; PCA Analytics 
+Pipelines</span> in Python and implemented multi-level inheritance hierarchies and operator overloading modules in C++.</p>
+  </section>
+  <section class="row" style="background: #0f172a;">
+    <h2>3. Leadership, Certifications &amp; Technical Achievements</h2>
+    <p>Technical Lead at the <span class="badge">University Coding &amp; AI Society</span>, organizing weekly algorithmic workshops, SQL query sprints, and hackathon mentorship.</p>
+    <p class="note">Certified in <span class="tag">AWS Cloud Foundations</span> <span class="tag">Database Design &amp; SQL</span> and finalist at the National Smart India Innovation Hackathon 2026.</p>
+  </section>
+  <section class="row" data-tier="honors" style="background: #162032;">
+    <h2>4. Live CSS Selector Specificity &amp; Inheritance Demonstration</h2>
+    <p>Root <code>body</code> rules pass <span class="badge">font-family</span> and <span class="badge">line-height</span> via inheritance, while non-inherited properties like padding and borders stay scoped.</p>
+    <p class="note">Specificity hierarchy active on this page: Inline (1,0,0,0) &gt; ID #top-rank 
+(1,0,0) &gt; Compound p.note (0,1,1) &gt; Class/Attribute (0,1,0) &gt; Element (0,0,1).</p>   </section>
+  <footer> &bull; Pure HTML5 &amp; CSS3 Row-Wise Profile &bull; Zero JavaScript &bull; 54 Lines Total</footer>
+</body>
+</html>

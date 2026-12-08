@@ -1,0 +1,19 @@
+PRACTICAL NO. 5
+
+AIM
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+THEORY
+HTML5 supports multimedia through the img, audio, and video elements. The img element displays a visual with alternative text. Audio and video elements provide built-in playback controls and can include multiple source formats. Captions can be added to video using track. Meaningful alternative text and accessible controls make multimedia content easier to use.
+
+PROCEDURE
+1. Save the file as event.html.
+2. Open it in a browser with an internet connection.
+3. View the event image and test the audio and video controls.
+4. If a media source is unavailable, replace its URL with a locally stored media file.
+
+LEARNING OUTCOME
+Integrate images, audio, and video into an event webpage using HTML5 multimedia elements.
+
+CONCLUSION
+An event webpage was created with multimedia elements and accessible image text.

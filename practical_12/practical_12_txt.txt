@@ -1,0 +1,24 @@
+EXPERIMENT NO. 12
+
+AIM
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+INTRODUCTION
+CSS selectors target HTML elements so that styles can be applied consistently. This practical uses element, class, ID, attribute and combined selectors, and demonstrates specificity and inheritance.
+
+CONCEPTS / FEATURES USED
+Element selectors, class selectors, ID selectors, attribute selectors, child selectors, descendant selectors, adjacent-sibling selectors and compound selectors are demonstrated. The page also shows CSS inheritance and selector specificity.
+
+PROCEDURE
+1. Create the HTML file using the supplied code.
+2. Save the file with the exact filename shown in this folder.
+3. For Experiment 11, keep practical_11_style.css in the same folder as the HTML file.
+4. Open the HTML file in a web browser.
+5. Resize the browser window where responsive behaviour is relevant.
+6. Inspect the page and verify the CSS features listed above.
+
+RESULT
+The webpage demonstrates the concepts and properties specified in the aim of this experiment.
+
+CONCLUSION
+The practical shows how CSS rules and layout properties can be used to style HTML content and organize a webpage.

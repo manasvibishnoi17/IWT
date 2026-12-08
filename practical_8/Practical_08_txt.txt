@@ -1,0 +1,19 @@
+PRACTICAL NO. 8
+
+AIM
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+THEORY
+Metadata is information about a webpage placed inside the head element. The title appears in the browser tab and is commonly used by search engines as a page title. Description metadata summarises the page. The viewport meta tag supports responsive display on mobile devices, and a favicon identifies the site in browser tabs. Semantic headings and meaningful content help both users and search engines understand the page.
+
+PROCEDURE
+1. Save the file as course.html.
+2. Open it in a browser and check the tab title and favicon.
+3. View the page source to inspect its metadata.
+4. Confirm that the content uses a logical heading hierarchy.
+
+LEARNING OUTCOME
+Create a course webpage with metadata, favicon, semantic structure, headings, and basic SEO elements.
+
+CONCLUSION
+The course webpage was prepared with relevant metadata and a clear semantic content structure.

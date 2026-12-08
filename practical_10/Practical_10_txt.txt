@@ -1,0 +1,19 @@
+PRACTICAL NO. 10
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+THEORY
+Web accessibility aims to make websites usable by people with different abilities and ways of interacting with devices. Semantic landmarks help assistive technologies identify page regions. Labels provide names for form controls, alt text describes meaningful images, and visible focus styles help keyboard users. Sufficient contrast, logical heading order, and status messages announced through aria-live improve the experience.
+
+PROCEDURE
+1. Save the file as accessible.html.
+2. Use Tab and Shift+Tab to move through links and form controls.
+3. Check that every form field has a visible label.
+4. Inspect the image alternative text and live feedback message.
+
+LEARNING OUTCOME
+Apply semantic HTML and accessibility features to a student webpage.
+
+CONCLUSION
+The webpage was improved with landmarks, labels, alternative text, keyboard focus, and accessible feedback.

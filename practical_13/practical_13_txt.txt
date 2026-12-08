@@ -1,0 +1,24 @@
+EXPERIMENT NO. 13
+
+AIM
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+INTRODUCTION
+The CSS box model describes how content, padding, borders and margins determine the space occupied by an element. The box-sizing property controls how width and height are calculated. This practical applies these properties to a service catalogue.
+
+CONCEPTS / FEATURES USED
+The layout demonstrates margin, padding, border, border radius, background, width, height, flex layout and box-sizing: border-box. Service details and prices are arranged in separate content and price areas.
+
+PROCEDURE
+1. Create the HTML file using the supplied code.
+2. Save the file with the exact filename shown in this folder.
+3. For Experiment 11, keep practical_11_style.css in the same folder as the HTML file.
+4. Open the HTML file in a web browser.
+5. Resize the browser window where responsive behaviour is relevant.
+6. Inspect the page and verify the CSS features listed above.
+
+RESULT
+The webpage demonstrates the concepts and properties specified in the aim of this experiment.
+
+CONCLUSION
+The practical shows how CSS rules and layout properties can be used to style HTML content and organize a webpage.

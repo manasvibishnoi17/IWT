@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron &amp; Ember Bistro Menu</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #f8fafc; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: linear-gradient(90deg, #b91c1c, #d97706); padding: 0.9rem 2.5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .pills { display: flex; gap: 8px; }
+    .pills span { background: rgba(0,0,0,0.3); padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+    .pills span:hover { background: #fff; color: #b91c1c; }
+    main { flex: 1; padding: 1% 1.8%; display: flex; flex-wrap: wrap; justify-content: space-between; align-content: stretch; gap: 12px; }
+    .card { flex: 1 1 23%; min-width: 260px; background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.25s, border-color 0.25s, box-shadow 
+0.25s; cursor: pointer; }
+    .card:hover { transform: translateY(-4px); border-color: #f59e0b; box-shadow: 0 8px 20px rgba(245, 158, 11, 0.25); }
+    .top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; border-bottom: 1px dashed #475569; padding-bottom: 6px; margin-bottom: 8px; }     h2 { font-size: 1.08rem; color: #fbbf24; }
+    .price { font-weight: 700; color: #34d399; font-size: 1.1rem; }
+    p { font-size: 0.88rem; color: #e2e8f0; line-height: 1.38; margin-bottom: 8px; }
+    .meta { font-size: 0.82rem; color: #38bdf8; font-weight: 600; margin-bottom: 8px; }
+    .bottom { display: flex; justify-content: space-between; align-items: center; }
+    .tag { background: #0f172a; color: #cbd5e1; padding: 3px 8px; border-radius: 4px; font-size: 0.78rem; }
+    .btn { background: #d97706; color: #fff; padding: 5px 11px; border-radius: 5px; font-size: 
+0.82rem; font-weight: 600; transition: 0.2s; }
+    .card:hover .btn { background: #f59e0b; color: #0f172a; }
+    footer { background: #020617; text-align: center; padding: 7px; font-size: 0.82rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1 style="font-size:1.45rem;">Saffron &amp; Ember Bistro</h1><small style="color:#fef3c7;">Responsive Flexbox Gourmet Menu &bull; Pure HTML5 &amp; CSS3</small></div>
+    <div class="pills"><span>All Dishes (8)</span><span>Wood-Fired</span><span>Chef 
+Specials</span><span>Desserts</span></div>
+  </header>
+  <main>
+    <article class="card"><div><div class="top"><h2>1. Truffle Burrata Pizza</h2><span class="price">$18.50</span></div><p>72-hour fermented sourdough crust baked at 850&deg;F with Pugliese burrata, roasted wild mushrooms, black truffle oil, and fresh basil.</p><div class="meta">Prep: 14 mins &bull; 680 kcal &bull; Pairs with Pinot Noir</div></div><div class="bottom"><span class="tag">Wood-Fired &bull; 
+Veg</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>2. Saffron Seafood Risotto</h2><span class="price">$24.00</span></div><p>Slow-simmered Italian Arborio rice infused with Kashmiri saffron threads, pan-seared jumbo prawns, calamari, and aged Parmigiano.</p><div class="meta">Prep: 20 mins &bull; 610 kcal &bull; Gluten-Free</div></div><div class="bottom"><span class="tag">Chef Special &bull; GF</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>3. Smoky Chipotle Burger</h2><span class="price">$16.75</span></div><p>Flame-grilled patty layered with aged smoked gouda, caramelized onions, crispy shallots, and house chipotle aioli on toasted brioche.</p><div class="meta">Prep: 12 mins &bull; 790 kcal &bull; Served with Fries</div></div><div	 	class="bottom"><span	 	class="tag">Bestseller	 	&bull; Spicy</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>4. Miso Glazed Salmon</h2><span class="price">$22.50</span></div><p>Crispy-skin Atlantic salmon fillet caramelized in sweet white miso glaze over charred sesame bok choy and jasmine coconut rice.</p><div class="meta">Prep: 16 mins &bull; 540 kcal &bull; Omega-3 Rich</div></div><div class="bottom"><span class="tag">High Protein &bull; GF</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>5. Paneer Tikka Lasagna</h2><span class="price">$17.25</span></div><p>Artisanal pasta sheets layered with char-grilled cottage cheese, velvety makhani tomato reduction, roasted peppers, and mozzarella.</p><div class="meta">Prep: 18 mins &bull; 650 kcal &bull; House Fusion</div></div><div class="bottom"><span class="tag">Fusion &bull; 
+Veg</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>6. Herb Lamb Chops</h2><span class="price">$27.50</span></div><p>Rosemary and garlic-crusted New Zealand rack of lamb seared medium-rare with truffle mashed potatoes and red wine reduction.</p><div class="meta">Prep: 22 mins &bull; 720 kcal &bull; Signature Dish</div></div><div class="bottom"><span class="tag">Grill &bull; GF</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>7. Avocado Quinoa Bowl</h2><span class="price">$15.00</span></div><p>Tri-color organic quinoa tossed with Hass avocado, roasted chickpeas, pickled radish, edamame, and citrus tahini dressing.</p><div class="meta">Prep: 10 mins &bull; 460 kcal &bull; Plant-Based</div></div><div class="bottom"><span class="tag">Vegan &bull; GF</span><span class="btn">+ Order</span></div></article>
+    <article class="card"><div><div class="top"><h2>8. Belgian Lava Fondant</h2><span class="price">$11.50</span></div><p>Warm 70% dark Belgian chocolate cake with a molten ganache center, served alongside Madagascar vanilla gelato and berry coulis.</p><div class="meta">Prep: 12 mins &bull; 520 kcal &bull; Freshly Baked</div></div><div class="bottom"><span class="tag">Artisan Dessert</span><span class="btn">+ Order</span></div></article>
+  </main>
+  <footer>Pure HTML5 &amp; CSS3 Responsive Flexbox Menu &bull; Zero JavaScript &bull; 45 Lines Total</footer>
+</body>
+</html>

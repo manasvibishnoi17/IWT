@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chitkara University – Accessible Student &amp; Course Portal</title>
+</head>
+<body bgcolor="beige">
+
+    <!-- Keyboard Skip Link: Allows keyboard users to jump directly to main content -->
+    <a href="#main-content" accesskey="s">Skip to Main Content (Alt + S)</a>
+
+    <hr>
+
+    <!-- Row 1: Semantic Header & Navigation on Left + Campus Photo with Detailed Alt Text on Right -->
+    <table bgcolor="brown" width="100%" cellpadding="10" cellspacing="0" role="presentation">
+        <tr>
+            <td width="55%" valign="top">
+                <header role="banner">
+                    <h1 >Chitkara University</h1>
+                    <nav aria-label="Primary Site Navigation">
+                        <a href="#welcome" accesskey="h" aria-current="page">Home</a> |
+                        <a href="#courses" accesskey="c">Courses</a> |
+                        <a href="#contact" accesskey="u">Contact</a>
+                    </nav>
+                </header>
+
+                <hr>
+
+                <main id="main-content" tabindex="-1">
+                    <section id="welcome" aria-labelledby="welcome-heading">
+                        <h2 id="welcome-heading">Welcome</h2>
+                        <p>
+                            Welcome to Chitkara University, a premier hub for hands-on learning, industry mentorship, and student innovation. Our green campus brings together experienced faculty, modern laboratories, and active student clubs so every learner turns classroom concepts into real-world skills.
+                        </p>
+                        <p>
+                            Whether you are passionate about software engineering, global business, or smart hardware systems, we provide the guidance and industry exposure needed to launch a strong career.
+                        </p>
+                        <a href="#courses" role="button" aria-label="Jump to the list of offered university courses">
+                            <button type="button" tabindex="-1">See our courses</button>
+                        </a>
+                    </section>
+                </main>
+            </td>
+
+            <td width="45%" align="center" valign="middle">
+                <figure>
+                    <img src="campus_sunset1.jpg"
+                         alt="Dusk view of Chitkara University campus featuring academic buildings silhouetted against an orange sunset sky and landscaped trees"
+                         width="240" height="310">
+                    <figcaption><small>Chitkara University Campus at Dusk</small></figcaption>
+                </figure>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Row 2: Courses & Accessible Contact Form on Left + Second Campus Photo on Right -->
+    <table width="100%" cellpadding="10" cellspacing="0" role="presentation">
+        <tr>
+            <td width="55%" valign="top">
+                <section id="courses" aria-labelledby="courses-heading">
+                    <h2 id="courses-heading">Courses</h2>
+                    <p>Explore our flagship undergraduate programs designed in collaboration with industry leaders:</p>
+                    <ul aria-label="Available Undergraduate Programs">
+                        <li>
+                            <strong>Computer Science &amp; Engineering (B.E.):</strong> Focuses on full-stack web development, artificial intelligence, data structures, and cloud computing through lab-first training.
+                        </li>
+                        <li>
+                            <strong>Business Management (BBA / MBA):</strong> Builds leadership, entrepreneurship, financial analytics, and real-world corporate case-study expertise.
+                        </li>
+                        <li>
+                            <strong>Electronics &amp; Communication (B.E.):</strong> Covers embedded systems, Internet of Things (IoT), VLSI design, and modern wireless communication networks.
+                        </li>
+                        <li>
+                            <strong>Bachelor of Computer Applications (BCA):</strong> Practical software development program emphasizing web technologies, databases, and mobile app design.
+                        </li>
+                    </ul>
+                </section>
+
+                <hr>
+
+                <section id="contact" aria-labelledby="contact-heading">
+                    <h2 id="contact-heading">Contact Us</h2>
+                    <address>
+                        <p><strong>Campus Address:</strong> Chandigarh–Patiala National Highway (NH-64), Rajpura, Punjab 140401</p>
+                        <p>
+                            <strong>Admissions Helpline:</strong> <a href="tel:+919501105714" aria-label="Call Chitkara University Admissions Helpline">+91 95011-05714</a> |
+                            <strong>Email:</strong> <a href="mailto:admissions@chitkara.edu.in" aria-label="Email Chitkara University Admissions">admissions@chitkara.edu.in</a>
+                        </p>
+                    </address>
+
+                    <form aria-labelledby="contact-heading" onsubmit="event.preventDefault(); document.getElementById('form-status').textContent='Thank you! Your inquiry has been received.';">
+                        <fieldset>
+                            <legend><strong>Student Inquiry Form (All fields marked * are required)</strong></legend>
+
+                            <p>
+                                <label for="name">Full Name *:</label><br>
+                                <input type="text" id="name" name="name" size="32"
+                                       placeholder="Enter your full name"
+                                       aria-required="true"
+                                       aria-describedby="name-hint"
+                                       required><br>
+                                <small id="name-hint">Enter your first and last name as on official records.</small>
+                            </p>
+
+                            <p>
+                                <label for="email">Email Address *:</label><br>
+                                <input type="email" id="email" name="email" size="32"
+                                       placeholder="student@example.com"
+                                       aria-required="true"
+                                       required>
+                            </p>
+
+                            <p>
+                                <label for="course">Select Course *:</label><br>
+                                <select id="course" name="course" aria-required="true" required>
+                                    <option value="">-- Choose a Program --</option>
+                                    <option value="cse">Computer Science &amp; Engineering</option>
+                                    <option value="bm">Business Management</option>
+                                    <option value="ece">Electronics &amp; Communication</option>
+                                    <option value="bca">Bachelor of Computer Applications</option>
+                                </select>
+                            </p>
+
+                            <p>
+                                <label for="query">Message:</label><br>
+                                <textarea id="query" name="query" rows="3" cols="30"
+                                          placeholder="Write your question here..."
+                                          aria-label="Additional questions or message"></textarea>
+                            </p>
+
+                            <button type="submit" aria-label="Submit your course inquiry">Send</button>
+                            <button type="reset" aria-label="Clear all form fields" onclick="document.getElementById('form-status').textContent='';">Clear</button>
+
+                            <!-- Live Region for Screen Readers -->
+                            <p id="form-status" role="status" aria-live="polite"></p>
+                        </fieldset>
+                    </form>
+                </section>
+            </td>
+
+            <td width="45%" align="center" valign="middle">
+                <figure>
+                    <img src="campus_sunset2.jpg"
+                         alt="Chitkara University open-air student plaza and outdoor food court seating illuminated by warm late-afternoon sunlight"
+                         width="380" height="285">
+                    <figcaption><small>Student Plaza and Outdoor Seating Area</small></figcaption>
+                </figure>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Row 3: Custom Bottom Image Placeholder -->
+    <table width="100%" cellpadding="10" cellspacing="0" role="presentation">
+        <tr>
+            <td align="center">
+                <figure>
+                    <img src="your_choice_image.jpg"
+                         alt="Students collaborating on a technical project during a campus innovation event"
+                         width="520">
+                    <figcaption><small>Campus Student Innovation Showcase</small></figcaption>
+                </figure>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <footer role="contentinfo">
+        <p align="center"><small>&copy; 2026 Chitkara University, Punjab. All Rights Reserved.</small></p>
+    </footer>
+
+</body>
+</html>

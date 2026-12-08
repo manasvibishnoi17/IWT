@@ -1,0 +1,178 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Student Registration Portal (Pure HTML5)</title>
+</head>
+<body bgcolor="#ffffff" text="#000000">
+
+    <!-- Full-Width Header Banner -->
+    <table width="100%" bgcolor="#f2f2f2" border="1" bordercolor="#000000" cellpadding="15" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font color="#000000" size="6"><b>Chitkara University – Online Student Registration Portal</b></font><br>
+                <font color="#222222" size="3">All fields marked with <b>*</b> are mandatory and validated using HTML5 attributes.</font>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <form action="#" method="post">
+
+        <!-- Section 1: Personal & Account Details + Student ID Icon -->
+        <fieldset>
+            <legend><b>1. Personal &amp; Account Details (HTML5 Validation)</b></legend>
+            <table width="100%" cellpadding="10" cellspacing="0" border="0">
+                <tr>
+                    <!-- Left Column: Form Table -->
+                    <td width="65%" valign="middle">
+                        <table width="100%" cellpadding="6" cellspacing="0" bgcolor="#ffffff" border="1" bordercolor="#000000">
+                            <tr>
+                                <td width="35%"><label for="fullname"><b>Full Name *:</b></label></td>
+                                <td width="65%">
+                                    <input type="text" id="fullname" name="fullname" size="42"
+                                           placeholder="Letters and spaces only (3 to 50 characters)"
+                                           pattern="[A-Za-z\s]{3,50}"
+                                           minlength="3" maxlength="50"
+                                           title="Name must be 3 to 50 letters only"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="rollno"><b>University Roll Number *:</b></label></td>
+                                <td>
+                                    <input type="text" id="rollno" name="rollno" size="42"
+                                           placeholder="10-digit numeric Roll No (e.g., 2610990123)"
+                                           pattern="[0-9]{10}"
+                                           minlength="10" maxlength="10"
+                                           title="Enter a valid 10-digit numeric roll number"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="email"><b>College Email ID *:</b></label></td>
+                                <td>
+                                    <input type="email" id="email" name="email" size="42"
+                                           placeholder="student@chitkara.edu.in"
+                                           pattern=".+@chitkara\.edu\.in"
+                                           title="Must be a valid @chitkara.edu.in email address"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="phone"><b>Mobile Number *:</b></label></td>
+                                <td>
+                                    <input type="tel" id="phone" name="phone" size="42"
+                                           placeholder="10-digit Indian mobile number starting with 6-9"
+                                           pattern="[6-9][0-9]{9}"
+                                           maxlength="10"
+                                           title="Enter a valid 10-digit Indian mobile number starting with 6–9"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="age"><b>Student Age *:</b></label></td>
+                                <td>
+                                    <input type="number" id="age" name="age"
+                                           min="17" max="30" placeholder="17–30"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="password"><b>Create Password *:</b></label></td>
+                                <td>
+                                    <input type="password" id="password" name="password" size="42"
+                                           placeholder="8 to 16 chars, 1 uppercase, 1 lowercase & 1 digit"
+                                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,16}"
+                                           minlength="8" maxlength="16"
+                                           title="Must contain 8–16 characters, including at least one uppercase letter, one lowercase letter, and one digit"
+                                           required>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+
+                    <!-- Right Column: Corresponding Photo/Icon -->
+                    <td width="35%" align="center" valign="middle">
+                        <img src="student_id_bw.png" alt="Student ID Card Illustration" width="220" height="180">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <!-- Section 2: Academic Information + Graduation Cap & Books Icon -->
+        <fieldset>
+            <legend><b>2. Academic Information</b></legend>
+            <table width="100%" cellpadding="10" cellspacing="0" border="0">
+                <tr>
+                    <!-- Left Column: Form Table -->
+                    <td width="65%" valign="middle">
+                        <table width="100%" cellpadding="6" cellspacing="0" bgcolor="#ffffff" border="1" bordercolor="#000000">
+                            <tr>
+                                <td width="35%"><b>Gender *:</b></td>
+                                <td width="65%">
+                                    <input type="radio" id="male" name="gender" value="Male" required>
+                                    <label for="male">Male</label> &nbsp;&nbsp;
+
+                                    <input type="radio" id="female" name="gender" value="Female">
+                                    <label for="female">Female</label> &nbsp;&nbsp;
+
+                                    <input type="radio" id="other" name="gender" value="Other">
+                                    <label for="other">Other</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="department"><b>Select Department *:</b></label></td>
+                                <td>
+                                    <select id="department" name="department" required>
+                                        <option value="">-- Choose Your Academic Branch --</option>
+                                        <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+                                        <option value="CSE-AI">CSE – Artificial Intelligence &amp; ML</option>
+                                        <option value="ECE">Electronics &amp; Communication Engineering (ECE)</option>
+                                        <option value="ME">Mechanical Engineering (ME)</option>
+                                        <option value="BCA">Bachelor of Computer Applications (BCA)</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="semester"><b>Current Semester (1–8) *:</b></label></td>
+                                <td>
+                                    <input type="number" id="semester" name="semester"
+                                           min="1" max="8" placeholder="1–8"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="dob"><b>Date of Birth *:</b></label></td>
+                                <td>
+                                    <input type="date" id="dob" name="dob"
+                                           min="1995-01-01" max="2009-12-31"
+                                           required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b>Elective Preferences:</b></td>
+                                <td>
+                                    <input type="checkbox" id="webdev" name="electives" value="Web Development">
+                                    <label for="webdev">Web Technologies</label> &nbsp;
+
+                                    <input type="checkbox" id="aiml" name="electives" value="AI & ML">
+                                    <label for="aiml">Artificial Intelligence &amp; ML</label> &nbsp;
+
+                                    <input type="checkbox" id="cloud" name="electives" value="Cloud Computing">
+                                    <label for="cloud">Cloud Computing</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="address"><b>Permanent Address *:</b></label></td>
+                                <td>
+                                    </td>
+                                    </tr>
+        
+                                </table>
+                            </body>
+                            </html>

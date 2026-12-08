@@ -1,0 +1,18 @@
+PRACTICAL NO. 4
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+THEORY
+HTML lists organise related information. An unordered list uses bullets, while an ordered list presents items in sequence. Lists can be nested to show subtopics. The table element arranges information into rows and columns using table, tr, th, and td. Hyperlinks and in-page navigation make related course information easier to access.
+
+PROCEDURE
+1. Save the file as courses.html and open it in a browser.
+2. Check the nested list of course modules.
+3. Review the course table and its headings.
+4. Use the navigation links to move between page sections.
+
+LEARNING OUTCOME
+Present course details through nested lists, a structured table, and hyperlinks.
+
+CONCLUSION
+A course information webpage was created with lists, a table, and navigation links.

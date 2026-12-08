@@ -1,0 +1,19 @@
+PRACTICAL NO.
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+THEORY
+HTML5 is the standard markup language used to structure web content. A document begins with <!DOCTYPE html> and contains a head section for metadata and a body section for visible content. Headings organise information, paragraphs contain text, and formatting elements such as strong, em, and mark provide emphasis. Comments document the source code and are not displayed by the browser. The anchor element creates hyperlinks.
+
+PROCEDURE
+1. Save the code as index.html.
+2. Open it in a web browser.
+3. Observe the heading hierarchy, profile paragraphs, and formatted text.
+4. Click the university link to verify navigation.
+
+LEARNING OUTCOME
+Create a structured personal profile using core HTML5 elements and hyperlinks.
+
+CONCLUSION
+A personal profile webpage was created successfully using HTML5 structure and text elements.
