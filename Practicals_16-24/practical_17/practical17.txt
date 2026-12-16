@@ -1,6 +1,0 @@
-PRACTICAL 17
-
-Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
-
-Theory:
-CSS transforms (translate, rotate, scale, skew) change the shape or position of an element without affecting the layout around it. Transitions make a property change smoothly over a set time, for example on hover. Keyframe animations (@keyframes with the animation property) define several stages and can repeat automatically.
