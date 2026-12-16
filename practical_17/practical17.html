@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transforms, Transitions and Animations</title>
+<style>
+body { font-family: Arial; background-color: #eaf5f2; text-align: center; margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+header { background-color: #285b4b; color: white; padding: 20px; } main { flex: 1; padding: 0 20px; } h2 { color: #285b4b; margin: 25px 0 5px; }
+img { width: 220px; height: 140px; margin: 10px; border-radius: 10px; transition: transform 
+0.5s; } img:hover { transform: rotate(10deg) scale(1.2); }
+.card { display: inline-block; width: 200px; padding: 15px; margin: 10px; background-color: white; border: 1px solid #285b4b;         border-radius: 10px; transition: transform 0.4s, box-shadow 0.4s; }
+.card:hover { transform: translateY(-15px); box-shadow: 0 10px 15px gray; }
+.btn { padding: 12px 25px; margin: 8px; color: white; background-color: #39775f; border: none; font-size: 16px;
+       transition: background-color 0.4s, transform 0.3s; }
+.btn:hover { background-color: orange; transform: scale(1.2) skew(-5deg); }
+.stage { height: 150px; margin: 10px 30px; background-color: #c9e5dc; border: 2px solid #285b4b; border-radius: 10px; padding-top: 35px; box-sizing: border-box; }
+.box { width: 80px; height: 80px; margin: 0 auto; background-color: crimson; animation: 
+move 3s infinite; }
+@keyframes move {
+  0% { transform: translateX(-250px) rotate(0deg); background-color: crimson; }
+  50% { transform: translateX(250px) rotate(180deg); background-color: orange; }
+  100% { transform: translateX(-250px) rotate(360deg); background-color: crimson; }
+}
+.pulse { animation: pulse 1.5s infinite; }
+@keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.15); } 100% 
+{ transform: scale(1); } }
+footer { background-color: #285b4b; color: white; padding: 15px; }
+</style>
+</head>
+<body>
+<header><h1 class="pulse">Campus Life</h1><p>Transforms, transitions and keyframe animations</p></header>
+<main>
+  <h2>Images (hover to rotate and scale)</h2>
+  <img src="img1.png" alt="Campus"><img src="img2.png" alt="Fest"><img src="img3.png" alt="Seminar">   <h2>Cards (hover to move up)</h2>
+  <div class="card"><h3>Hackathon</h3><p>24-hour coding event.</p></div>
+  <div class="card"><h3>Cultural Fest</h3><p>Music and dance.</p></div>
+  <div class="card"><h3>Workshop</h3><p>Learn web design.</p></div>
+  <h2>Buttons (hover to scale and skew)</h2>
+  <button class="btn">Register</button><button class="btn">Download</button><button class="btn">Contact</button>   <h2>Keyframe Animation</h2>
+  <div class="stage"><div class="box"></div></div>
+</main>
+<footer>MANASVI BISHNOI | Roll No. 2610991012</footer>
+</body>
+</html>

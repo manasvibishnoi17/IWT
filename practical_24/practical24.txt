@@ -1,0 +1,15 @@
+PRACTICAL 24
+
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Theory:
+A responsive website adapts to every screen size. This mini project combines HTML5 semantic elements, CSS3 effects and media queries, and Bootstrap components, followed by testing, optimization and deployment.
+
+Techniques used in the project:
+Technique | Used in this project
+HTML5 | header, nav, main, section, footer, meta description, form with required fields
+CSS3 | gradient background, transition, transform, box-shadow, media query
+Bootstrap | navbar, grid (row/col), cards, buttons, form controls, utility classes
+Testing | Checked at 794 px (desktop) and 375 px (mobile) widths; menu collapses on mobile
+Optimization | No large images, small CSS, Bootstrap loaded from a CDN
+Deployment | Uploaded to GitHub Pages as in Experiment 22 (file renamed to index.html)

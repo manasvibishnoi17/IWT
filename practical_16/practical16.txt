@@ -1,0 +1,6 @@
+PRACTICAL 16
+
+Aim: Develop any webpage with pseudo-classes and pseudo- elements. Use pseudo-elements before and after to insert decorative or functional content without modifying HTML.
+
+Theory:
+A pseudo-class (single colon) selects an element in a particular state or position, such as :hover, :focus, :active, :visited, :first-child and :nth-child(). A pseudo-element (double colon) styles a part of an element or adds generated content, such as ::before and ::after. These need the content property and let us add symbols or labels without changing the HTML.
