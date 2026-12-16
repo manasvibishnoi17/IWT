@@ -1,0 +1,6 @@
+PRACTICAL 19
+
+Aim: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Theory:
+Bootstrap components are ready-made interface parts. The navbar collapses into a toggle button on small screens, form classes (form-control, form-select) style inputs, buttons use btn classes, and cards group related content. The grid arranges these components responsively.

@@ -1,0 +1,6 @@
+PRACTICAL 18
+
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+Theory:
+Bootstrap is a CSS framework with a 12-column grid built from containers, rows and columns. Breakpoint classes such as col-sm-6 and col-md-4 change the layout according to screen width. Utility classes (bg-*, text-*, p-*, m-*, border, rounded, d-flex) apply common styles without custom CSS.

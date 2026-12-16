@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Event - Tech Fest 2026</title>
+<style> body { margin: 0; font-family: Arial; font-size: 18px; background-color: #eaf5f2; min-height: 
+100vh; display: flex; flex-direction: column; }
+header { background-color: #285b4b; color: white; text-align: center; padding: 25px; } section { padding: 5px 40px; } h2 { color: #285b4b; }
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .gallery img { width: 30%; min-width: 200px; height: auto; border-radius: 8px; } table { width: 100%; border-collapse: collapse; background-color: white; } td, th { border: 1px solid #285b4b; padding: 8px; text-align: center; } th { background-color: #c9e5dc; } .video-box { text-align: center; flex: 1; } video { max-width: 100%; height: auto; }
+footer { background-color: #285b4b; color: white; text-align: center; padding: 15px; }
+@media (max-width: 768px) { .gallery img { width: 45%; } }
+@media (max-width: 480px) { .gallery img { width: 100%; } header h1 { font-size: 22px; } section { padding: 5px 15px; } }
+</style>
+</head>
+<body>
+<header><h1>Tech Fest 2026</h1><p>Chitkara University | 15-17 March</p></header> <section>
+  <h2>About the Event</h2>
+  <p>Tech Fest is the yearly college event with coding contests, workshops, music and cultural programs for all students.</p>
+</section>
+<section class="gallery">
+  <!-- Optimized: small JPG files, width/height given, lazy loading -->
+  <img src="img1_small.jpg" width="400" height="250" alt="Campus view">
+  <img src="img2_small.jpg" width="400" height="250" alt="Fest stage" loading="lazy">
+  <img src="img3_small.jpg" width="400" height="250" alt="Seminar hall" loading="lazy"> </section>
+<section>
+  <h2>Event Schedule</h2>
+  <table>
+    <tr><th>Day</th><th>Event</th><th>Venue</th></tr>
+    <tr><td>15 March</td><td>Coding Contest</td><td>Lab 1</td></tr>
+    <tr><td>16 March</td><td>Web Workshop</td><td>Seminar Hall</td></tr>
+    <tr><td>17 March</td><td>Cultural Night</td><td>Main Stage</td></tr>
+  </table>
+</section>
+<section class="video-box">
+  <h2>Event Highlights</h2>
+  <!-- Optimized: small video, preload none so it loads only when played -->
+  <video controls preload="none" poster="img2_small.jpg" width="400">     <source src="video_small.mp4" type="video/mp4">     Your browser does not support the video tag.
+  </video>
+</section>
+<footer>MANASVI BISHNOI | Tech Fest 2026</footer>
+</body> </html>

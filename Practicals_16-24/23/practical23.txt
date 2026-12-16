@@ -1,0 +1,19 @@
+PRACTICAL 23
+
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Theory:
+Website maintenance keeps a deployed site correct and usable. It includes updating content, fixing broken links, validating HTML and CSS, checking accessibility (alt text, colour contrast, language attribute) and testing responsiveness.
+
+Maintenance tasks performed:
+Task | Action | Status
+Update content | Year changed to 2026 and a new registration notice added | Done
+Broken links | evnts.html corrected to events.html | Done
+Validate HTML and CSS | lang, charset and title added; W3C validators used | Done
+Accessibility | alt text added to the image; text color has good contrast | Done
+Responsive behavior | viewport meta tag, max-width: 100% on image, media query for menu | Done
+Link check result:
+Link | Before | After
+evnts.html / events.html | Broken | Working
+contact.html | Working | Working
+img2_small.jpg | Working | Working
